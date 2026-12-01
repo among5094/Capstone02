@@ -218,9 +218,7 @@ flowchart TD
     K -. 개선 과제 .-> M[인증 횟수 및 배지 연동]
 
 
-<br><br>
-
-## 💡 What I Learned
+---
 
 ## 💡 What I Learned
 
