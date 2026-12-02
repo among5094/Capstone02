@@ -46,6 +46,53 @@ YOLOv5 기반 객체 탐지 기술을 활용한 텀블러 인증 기능을 추�
 
 <br>
 
+## 🎬 Application Demo
+
+### 1. 로그인 화면
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/0d3c0e01-e675-47a5-a0a1-d0f295113000" />
+<img width="218" alt="image" src="https://github.com/user-attachments/assets/7f7bba3c-4be4-4586-b28a-a7ff6e74db3c" />
+
+- 쏙쏙분리 애플리케이션의 로그인 화면입니다.
+- 사용자는 이메일과 비밀번호를 입력해 로그인할 수 있고 회원가입 버튼을 통해 신규 가입도 가능합니다.
+- 로그인 성공 시 토스트 메시지를 통해 로그인되었음을 확인할 수 있습니다.
+
+<br>
+
+### 2. 분리수거 정보 안내 기능
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/4f874f1a-758d-47d3-a198-40fc76dafbbe" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/d3e6c205-4859-4d98-ac07-8269b94e493f" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/36e67077-5164-4ced-a87f-ad8de02a07a1" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/7faffc4d-3282-46dc-81b5-683bc5da9dc2" />
+
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/280c1ae1-4eb6-47a1-a0c0-77e519382780" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/4ad3b2fd-5491-496d-a961-5ffde9f4c419" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/dc7da3dd-de08-4d81-b90c-65485f594b73" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/3fe595cd-7e46-4eb5-b300-94444ef819ec" />
+
+- 메인 화면에서 플라스틱, 페트병, 비닐, 캔, 종이, 종이팩, 유리, 음식물, 의류, 일반쓰레기 등 총 10개의 카테고리를 제공합니다.
+- 사용자가 원하는 품목의 아이콘을 선택하면 해당 품목의 상세 분리수거 안내 페이지로 이동합니다.
+- 품목별 올바른 배출 방법 및 주의사항을 확인할 수 있습니다.
+- 재활용 이후 어떤 제품으로 재탄생하는지 이미지와 함께 제공하여 사용자의 이해를 돕습니다.
+
+<br>
+
+### 3. AI 기반 텀블러 사용 인증 기능
+
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/6ef6e9b9-69c2-4fe9-874f-3ac2993b8213" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/5ab1347f-9ed8-4ac6-a281-dac038f95f16" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/3b0a94f5-3e97-49a4-9e27-ff862a2c2f22" />
+
+- 사용자가 촬영하기 버튼을 눌러 이미지를 선택하면, AI 모델이 이미지 속 텀블러 존재 여부를 판별합니다.
+- 텀블러가 감지되면 인증 성공으로 처리되며 누적 인증 횟수와 연동되는 기능을 구현하고자 했습니다.
+  
+#### 🔧 한계 및 개선 필요 사항
+- 현재는 앱 실행 직후에도 인증 완료 토스트 메시지가 먼저 출력되는 문제가 있었습니다.
+- 토스트 메시지는 출력되지만 누적 인증 횟수는 증가하지 않아 추후 인증 로직과 상태 처리 부분을 보완할 필요가 있습니다.
+이 부분은 프로젝트를 진행하며 확인한 개선 과제로 남아 있습니다.
+  
+<br>
+
+
 ---
 
 ## 👥 Team Members
