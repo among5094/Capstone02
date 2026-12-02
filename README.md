@@ -161,14 +161,20 @@ YOLOv5 기반 객체 탐지 기술을 활용한 텀블러 인증 기능을 추�
 
 - 이미지 라벨링을 통한 객체 탐지 학습 데이터 구성
 - 원본 이미지 90°, 180°, 270° 회전
+ <img width="700" alt="image" src="https://github.com/user-attachments/assets/836e70d8-fb8d-43f8-9604-c117c26acc1e" />
+  
 - 가우시안 노이즈(Gaussian Noise) 추가
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/22a4507f-2b58-4ef4-b0b0-a1aa5e96789b" />
+
 - 이미지 확대 및 축소
 - 이미지 좌우 반전 및 이동
 - 증강된 이미지 저장 및 시각화
+<img width="645" height="394" alt="image" src="https://github.com/user-attachments/assets/3fd4e11e-a79c-4db2-bd09-d071bf643a1e" />
+
+
 - 총 970장의 전처리 데이터를 활용한 모델 학습
 
-다양한 이미지 변화를 학습 데이터에 반영하여 
-실제 촬영 환경에서의 일반화 성능을 고려했습니다.
+다양한 이미지 변화를 학습 데이터에 반영해서 일반화 성능을 고려했습니다.
 
 ### 3. YOLOv5 객체 탐지 모델 학습
 
@@ -207,10 +213,18 @@ Google Colab 환경에서 사전 학습된 YOLOv5s 모델을 활용해 텀블러
 학습된 모델의 객체 탐지 결과를 확인하기 위해 다양한 이미지로 테스트를 진행했습니다.
 
 - 학습 데이터에 포함된 이미지
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/408cb373-f0c8-49ee-b40f-c1eb7dd4e024" />
+
 - 학습 데이터에 포함되지 않은 이미지
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/5370a3c4-f053-4fea-b6f4-89abbe56b995" />
+
 - 여러 개의 텀블러가 포함된 이미지
 - 다양한 배경과 촬영 각도를 가진 이미지
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/e2ea82a5-88a5-44e1-9c64-68a3032b3dac" />
+
 - 실제 환경에서 직접 촬영한 이미지
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/a99968bc-d46b-4923-975e-03c12c056841" />
+
 
 학습에 사용하지 않은 이미지에서도 텀블러를 탐지할 수 있는지 확인하며 모델의 일반화 가능성을 검토했습니다.
 
